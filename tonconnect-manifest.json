@@ -1,10 +1,10 @@
 {
   "name": "PinguApp",
   "description": "This is my Telegram Mini App with TonConnect.",
-  "url": "https://pinguo9.vercel.app/",
-  "iconUrl": "https://pinguo9.vercel.app/icon.png",
-  "termsUrl": "https://pinguo9.vercel.app/terms.html",
-  "privacyUrl": "https://pinguo9.vercel.app/privacy.html",
+  "url": "https://pingu-coin-blond.vercel.app",
+  "iconUrl": "https://pingu-coin-blond.vercel.app/icon.png",
+  "termsUrl": "https://pingu-coin-blond.vercel.app/terms.html",
+  "privacyUrl": "https://pingu-coin-blond.vercel.app/privacy.html",
   "bridgeUrl": "https://bridge.tonapi.io/bridge",
   "universalLink": "https://app.tonkeeper.com/ton-connect"
 }
